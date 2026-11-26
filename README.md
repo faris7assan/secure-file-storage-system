@@ -2,7 +2,7 @@
 
 ## Hybrid Cryptography & Secure File Handling
 
-Educational Python project demonstrating hybrid file encryption using symmetric encryption for file data, RSA-OAEP for session-key protection, SHA-256 hashing, and RSA-PSS signatures.
+ Python project demonstrating hybrid file encryption using symmetric encryption for file data, RSA-OAEP for session-key protection, SHA-256 hashing, and RSA-PSS signatures.
 
 > **Project status:** Educational / research software. Not production cryptographic storage.
 
